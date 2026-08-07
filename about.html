@@ -1,0 +1,355 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Feast Catering | About Us</title>
+    <meta name="description" content="Learn about Royal Feast Catering, our master chefs, and our journey in providing luxury catering services.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css?v=3">
+    <style>
+        .page-header {
+            background-color: var(--primary);
+            padding: 150px 0 100px;
+        }
+    </style>
+    <link rel="icon" type="image/svg+xml" href="assets/images/website-logo.svg">
+</head>
+<body>
+
+    <div class="luxury-loader">
+        <div class="loader-plate"></div>
+        <h4 class="mt-4 font-accent text-primary">Royal Feast</h4>
+    </div>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar navbar-expand-xl sticky-top navbar-luxury navbar-dark-text">
+        <div class="container">
+            <a class="navbar-brand text-primary d-flex align-items-center gap-2" href="index.html"><img src="assets/images/website-logo.svg" alt="Logo" class="website-logo" style="height:60px; width:auto; object-fit:contain;"><span>Royal Feast</span></a>
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+                <i data-lucide="menu" class="text-dark"></i>
+            </button>
+            
+            <div class="collapse navbar-collapse d-none d-xl-block">
+                                                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Services <i data-lucide="chevron-down" style="width:14px; height:14px; margin-bottom:-2px;"></i></a>
+                        <ul class="dropdown-menu border-0 shadow-sm rounded-3 mt-3">
+                            <li><a class="dropdown-item py-2 fw-medium" href="wedding-catering.html">Wedding Catering</a></li>
+                            <li><a class="dropdown-item py-2 fw-medium" href="event-catering.html">Event Catering</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Explore <i data-lucide="chevron-down" style="width:14px; height:14px; margin-bottom:-2px;"></i></a>
+                        <ul class="dropdown-menu border-0 shadow-sm rounded-3 mt-3">
+                            <li><a class="dropdown-item py-2 fw-medium" href="menu.html">Our Menus</a></li>
+                            <li><a class="dropdown-item py-2 fw-medium" href="packages.html">Packages</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item d-flex align-items-center ms-lg-3 gap-2 mt-3 mt-lg-0">
+                        <button id="theme-toggle" class="btn btn-sm btn-outline-secondary rounded-circle d-flex align-items-center justify-content-center p-2" style="width:36px; height:36px;" onclick="toggleTheme()">
+                            <i data-lucide="moon" class="theme-icon" style="width:16px;"></i>
+                        </button>
+                        <button id="rtl-toggle" class="btn btn-sm btn-outline-secondary rounded-circle d-flex align-items-center justify-content-center p-2" style="width:36px; height:36px;" onclick="toggleRTL()"><i data-lucide="arrow-left-right" style="width:16px;"></i></button>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="login.html" class="btn-luxury">LOGIN</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header bg-light">
+            <h5 class="offcanvas-title font-heading text-primary d-flex align-items-center gap-2"><img src="assets/images/website-logo.svg" alt="Logo" class="website-logo" style="height:50px; width:auto; object-fit:contain;">Royal Feast</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+                        <div class="offcanvas-body d-flex flex-column align-items-center text-center">
+            <ul class="navbar-nav flex-column mb-2 mb-lg-0 w-100 align-items-center text-center">
+                <li class="nav-item w-100"><a class="nav-link" href="index.html">Home 1</a></li>
+                <li class="nav-item w-100"><a class="nav-link" href="home-2.html">Home 2</a></li>
+                <li class="nav-item w-100"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item dropdown w-100">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Service <i data-lucide="chevron-down" style="width:14px; height:14px; margin-bottom:-2px;"></i></a>
+                    <ul class="dropdown-menu border-0 shadow-sm text-center w-100">
+                        <li><a class="dropdown-item justify-content-center" href="wedding-catering.html">Wedding Catering</a></li>
+                        <li><a class="dropdown-item justify-content-center" href="event-catering.html">Event Catering</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown w-100">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Explore <i data-lucide="chevron-down" style="width:14px; height:14px; margin-bottom:-2px;"></i></a>
+                    <ul class="dropdown-menu border-0 shadow-sm text-center w-100">
+                        <li><a class="dropdown-item justify-content-center" href="menu.html">Our Menus</a></li>
+                        <li><a class="dropdown-item justify-content-center" href="packages.html">Packages</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item w-100"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                <li class="nav-item w-100"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item d-flex align-items-center justify-content-center gap-2 mt-4 w-100">
+                    <button class="btn btn-sm btn-outline-secondary rounded-circle d-flex align-items-center justify-content-center p-2" style="width:36px; height:36px;" onclick="toggleTheme()">
+                        <i data-lucide="moon" class="theme-icon" style="width:16px;"></i>
+                    </button>
+                    <button class="btn btn-sm btn-outline-secondary rounded-circle d-flex align-items-center justify-content-center p-2" style="width:36px; height:36px;" onclick="toggleRTL()">
+                        <i data-lucide="arrow-left-right" style="width:16px;"></i>
+                    </button>
+                </li>
+                <li class="nav-item mt-3 w-100">
+                    <a href="login.html" class="btn-luxury w-100 text-center justify-content-center">LOGIN</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+        <!-- Section 1: Our Story -->
+        <section class="page-header text-center text-white position-relative">
+            <div class="container position-relative z-1" data-aos="fade-up">
+                <h1 class="display-3 font-heading fw-medium mb-3 split-text">Our Story</h1>
+                <p class="lead font-accent fs-4 fst-italic">Crafting culinary perfection since 2010.</p>
+            </div>
+        </section>
+
+        <section class="section-padding bg-light">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6" data-aos="fade-right">
+                        <div class="position-relative">
+                            <img src="assets/images/A Legacy of Taste.png" class="img-fluid rounded-4 shadow-lg border border-4 border-white tilt-card w-100" style="object-fit:cover;" alt="A Legacy of Taste">
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-left">
+                        <h5 class="text-secondary font-accent">The Beginning</h5>
+                        <h2 class="display-5 font-heading text-dark mb-4">A Legacy of Taste</h2>
+                        <p class="text-muted mb-4 font-body">Founded on a passion for exquisite flavors and unparalleled service, Royal Feast began as a small boutique caterer. Over the years, our dedication to quality transformed us into an international premium catering brand.</p>
+                        <p class="text-muted mb-4 font-body">We believe that food is more than sustenance; it is an experience, a memory woven into the fabric of your most cherished celebrations. From intimate weddings to grand corporate galas, we deliver nothing short of luxury.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Mission & Vision -->
+        <section class="section-padding bg-dark text-white position-relative overflow-hidden">
+            <div class="container position-relative z-1">
+                <div class="row g-5">
+                    <div class="col-lg-6" data-aos="fade-up">
+                        <div class="p-5 border border-secondary border-opacity-25 rounded-4 h-100 position-relative group tilt-card">
+
+                            <h3 class="font-heading text-primary mb-4">Our Mission</h3>
+                            <p class="text-white-50 fs-5 font-accent fst-italic mb-0">"To elevate every event into a royal feast through innovative culinary artistry, premium ingredients, and impeccable presentation, ensuring a luxurious experience for every guest."</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="p-5 border border-secondary border-opacity-25 rounded-4 h-100 position-relative group tilt-card">
+
+                            <h3 class="font-heading text-secondary mb-4">Our Vision</h3>
+                            <p class="text-white-50 fs-5 font-accent fst-italic mb-0">"To be recognized globally as the premier choice for luxury event catering, setting the standard for fine dining, hospitality, and unforgettable celebrations."</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="p-5 border border-secondary border-opacity-25 rounded-4 h-100 position-relative group tilt-card">
+
+                            <h3 class="font-heading text-primary mb-4">Our Values</h3>
+                            <p class="text-white-50 fs-5 font-accent fst-italic mb-0">"Commitment to excellence, unwavering integrity in our sourcing, and an absolute passion for every single dish we craft for your special moments."</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+                        <div class="p-5 border border-secondary border-opacity-25 rounded-4 h-100 position-relative group tilt-card">
+
+                            <h3 class="font-heading text-secondary mb-4">Our Promise</h3>
+                            <p class="text-white-50 fs-5 font-accent fst-italic mb-0">"To deliver a flawless and unforgettable luxury catering experience that not only meets but consistently exceeds your highest expectations."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Meet Our Master Chefs -->
+        <section class="section-padding bg-light">
+            <div class="container">
+                <div class="text-center mb-5" data-aos="fade-up">
+                    <h5 class="text-secondary font-accent">The Masters</h5>
+                    <h2 class="display-5 font-heading text-dark split-text">Meet Our Master Chefs</h2>
+                </div>
+                <div class="row g-4 justify-content-center">
+                    <!-- Chef 1 -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card border-0 rounded-4 shadow-sm overflow-hidden text-center tilt-card">
+                            <img src="assets/images/Chef Alexander.png" class="card-img-top" style="height:350px; object-fit:cover;" alt="Executive Chef">
+                            <div class="card-body p-4 bg-white">
+                                <h4 class="font-heading mb-1">Chef Alexander</h4>
+                                <p class="text-secondary font-accent fst-italic mb-3">Executive Chef</p>
+                                <div class="d-flex justify-content-center gap-3">
+                                    <a href="#" class="text-muted"><i data-lucide="instagram" style="width:18px;"></i></a>
+                                    <a href="#" class="text-muted"><i data-lucide="twitter" style="width:18px;"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Chef 2 -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card border-0 rounded-4 shadow-sm overflow-hidden text-center tilt-card">
+                            <img src="assets/images/Chef Isabella.png" class="card-img-top" style="height:350px; object-fit:cover; object-position: top;" alt="Pastry Chef">
+                            <div class="card-body p-4 bg-white">
+                                <h4 class="font-heading mb-1">Chef Isabella</h4>
+                                <p class="text-secondary font-accent fst-italic mb-3">Head Pastry Chef</p>
+                                <div class="d-flex justify-content-center gap-3">
+                                    <a href="#" class="text-muted"><i data-lucide="instagram" style="width:18px;"></i></a>
+                                    <a href="#" class="text-muted"><i data-lucide="twitter" style="width:18px;"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Chef 3 -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card border-0 rounded-4 shadow-sm overflow-hidden text-center tilt-card">
+                            <img src="assets/images/Chef Marcus.png" class="card-img-top" style="height:350px; object-fit:cover;" alt="Sous Chef">
+                            <div class="card-body p-4 bg-white">
+                                <h4 class="font-heading mb-1">Chef Marcus</h4>
+                                <p class="text-secondary font-accent fst-italic mb-3">Executive Sous Chef</p>
+                                <div class="d-flex justify-content-center gap-3">
+                                    <a href="#" class="text-muted"><i data-lucide="instagram" style="width:18px;"></i></a>
+                                    <a href="#" class="text-muted"><i data-lucide="twitter" style="width:18px;"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Achievements -->
+        <section class="py-5 bg-white border-top border-light">
+            <div class="container py-5">
+                <div class="text-center mb-5" data-aos="fade-up">
+                    <h5 class="text-secondary font-accent">Recognition</h5>
+                    <h2 class="display-5 font-heading text-dark">Our Achievements</h2>
+                </div>
+                <div class="row g-4 text-center">
+                    <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="p-4 border rounded-4 border-light shadow-sm h-100 tilt-card">
+                            <img src="assets/images/Best Luxury Caterer.png" class="mb-3 img-fluid mx-auto" style="height:60px; object-fit:contain;" alt="Best Luxury Caterer">
+                            <h4 class="font-heading fs-5 text-nowrap">Best Luxury Caterer</h4>
+                            <p class="text-muted mb-0">Global Wedding Awards 2024</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="p-4 border rounded-4 border-light shadow-sm h-100 tilt-card">
+                            <img src="assets/images/5-Star Culinary Excellence.png" class="mb-3 img-fluid mx-auto" style="height:60px; object-fit:contain;" alt="5-Star Culinary Excellence">
+                            <h4 class="font-heading fs-5 text-nowrap">5-Star Culinary Excellence</h4>
+                            <p class="text-muted mb-0">International Food Critic Society</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="p-4 border rounded-4 border-light shadow-sm h-100 tilt-card">
+                            <img src="assets/images/Top 10 Event Providers.png" class="mb-3 img-fluid mx-auto" style="height:60px; object-fit:contain;" alt="Top 10 Event Providers">
+                            <h4 class="font-heading fs-5 text-nowrap">Top 10 Event Providers</h4>
+                            <p class="text-muted mb-0">Corporate Event Magazine 2025</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="p-4 border rounded-4 border-light shadow-sm h-100 tilt-card">
+                            <img src="assets/images/Outstanding Service.png" class="mb-3 img-fluid mx-auto rounded-circle" style="height:60px; object-fit:contain;" alt="Outstanding Service">
+                            <h4 class="font-heading fs-5 text-nowrap">Outstanding Service</h4>
+                            <p class="text-muted mb-0">Hospitality Excellence 2024</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+        <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container pt-4">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h3 class="font-heading text-primary mb-4 d-flex align-items-center gap-2"><img src="assets/images/website-logo.svg" alt="Logo" class="website-logo" style="height:80px; width:auto; object-fit:contain;">Royal Feast</h3>
+                    <p class="text-white-50">Crafting unforgettable culinary experiences for your most cherished moments. Premium catering for luxury weddings and corporate events.</p>
+                    <div class="d-flex gap-4 mt-4 align-items-center">
+                        <a href="#" class="text-white text-decoration-none hover-primary transition-all">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" class="text-white text-decoration-none hover-primary transition-all">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="#" class="text-white text-decoration-none hover-primary transition-all" title="X">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>
+                        </a>
+                        <a href="#" class="text-white text-decoration-none hover-primary transition-all">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.1c.3-1.4 1.4-2.5 2.8-2.8C8 4 12 4 12 4s4 0 6.7.3c1.4.3 2.5 1.4 2.8 2.8.3 1.8.3 4.9.3 4.9s0 3.1-.3 4.9c-.3 1.4-1.4 2.5-2.8 2.8-2.7.3-6.7.3-6.7.3s-4 0-6.7-.3c-1.4-.3-2.5-1.4-2.8-2.8C2 15 2 11.9 2 11.9s0-3.1.5-4.8z"/><path d="m9.5 15.5 6-3.5-6-3.5z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="font-accent text-secondary mb-4">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none hover-primary transition-all">About Us</a></li>
+                        <li class="mb-2"><a href="menu.html" class="text-white-50 text-decoration-none hover-primary transition-all">Our Menus</a></li>
+                        <li class="mb-2"><a href="gallery.html" class="text-white-50 text-decoration-none hover-primary transition-all">Gallery</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-white-50 text-decoration-none hover-primary transition-all">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="font-accent text-secondary mb-4">Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="wedding-catering.html" class="text-white-50 text-decoration-none hover-primary transition-all">Wedding</a></li>
+                        <li class="mb-2"><a href="event-catering.html" class="text-white-50 text-decoration-none hover-primary transition-all">Corporate</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-primary transition-all">Private Parties</a></li>
+                        <li class="mb-2"><a href="packages.html" class="text-white-50 text-decoration-none hover-primary transition-all">Packages</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="font-accent text-secondary mb-4">Newsletter</h5>
+                    <p class="text-white-50">Subscribe to get the latest updates and exclusive offers.</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control bg-transparent text-white border-secondary shadow-none" placeholder="Email Address">
+                        <button class="btn btn-secondary text-dark fw-medium" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary opacity-25 my-4">
+            <div class="text-center text-white-50">
+                <small>&copy; 2026 Royal Feast Catering. All Rights Reserved.</small>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+

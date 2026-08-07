@@ -1,0 +1,497 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Feast Catering | Home 2</title>
+    <meta name="description" content="Royal Feast Catering offers premium, luxury catering for weddings and corporate events.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css?v=3">
+    <style>
+        .editorial-hero {
+            background-color: var(--bg-light);
+            padding-top: 150px;
+        }
+        .stats-number {
+            font-family: var(--font-heading);
+            font-size: 3.5rem;
+            color: var(--secondary);
+        }
+    </style>
+    <link rel="icon" type="image/svg+xml" href="assets/images/website-logo.svg">
+</head>
+<body>
+
+    <div class="luxury-loader">
+        <div class="loader-plate"></div>
+        <h4 class="mt-4 font-accent text-primary">Royal Feast</h4>
+    </div>
+
+    <!-- Sticky Glassmorphism Navbar (Dark Text Version for light bg) -->
+    <nav class="navbar navbar-expand-xl sticky-top navbar-luxury navbar-dark-text">
+        <div class="container">
+            <a class="navbar-brand text-primary d-flex align-items-center gap-2" href="index.html"><img src="assets/images/website-logo.svg" alt="Logo" class="website-logo" style="height:60px; width:auto; object-fit:contain;"><span>Royal Feast</span></a>
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+                <i data-lucide="menu" class="text-dark"></i>
+            </button>
+            
+            <div class="collapse navbar-collapse d-none d-xl-block">
+                                                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="home-2.html">Home 2</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Services <i data-lucide="chevron-down" style="width:14px; height:14px; margin-bottom:-2px;"></i></a>
+                        <ul class="dropdown-menu border-0 shadow-sm rounded-3 mt-3">
+                            <li><a class="dropdown-item py-2 fw-medium" href="wedding-catering.html">Wedding Catering</a></li>
+                            <li><a class="dropdown-item py-2 fw-medium" href="event-catering.html">Event Catering</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Explore <i data-lucide="chevron-down" style="width:14px; height:14px; margin-bottom:-2px;"></i></a>
+                        <ul class="dropdown-menu border-0 shadow-sm rounded-3 mt-3">
+                            <li><a class="dropdown-item py-2 fw-medium" href="menu.html">Our Menus</a></li>
+                            <li><a class="dropdown-item py-2 fw-medium" href="packages.html">Packages</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item d-flex align-items-center ms-lg-3 gap-2 mt-3 mt-lg-0">
+                        <button id="theme-toggle" class="btn btn-sm btn-outline-secondary rounded-circle d-flex align-items-center justify-content-center p-2" style="width:36px; height:36px;" onclick="toggleTheme()">
+                            <i data-lucide="moon" class="theme-icon" style="width:16px;"></i>
+                        </button>
+                        <button id="rtl-toggle" class="btn btn-sm btn-outline-secondary rounded-circle d-flex align-items-center justify-content-center p-2" style="width:36px; height:36px;" onclick="toggleRTL()"><i data-lucide="arrow-left-right" style="width:16px;"></i></button>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="login.html" class="btn-luxury">LOGIN</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu (same as index.html) -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header bg-light">
+            <h5 class="offcanvas-title font-heading text-primary d-flex align-items-center gap-2"><img src="assets/images/website-logo.svg" alt="Logo" class="website-logo" style="height:50px; width:auto; object-fit:contain;">Royal Feast</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+                        <div class="offcanvas-body d-flex flex-column align-items-center text-center">
+            <ul class="navbar-nav flex-column mb-2 mb-lg-0 w-100 align-items-center text-center">
+                <li class="nav-item w-100"><a class="nav-link" href="index.html">Home 1</a></li>
+                <li class="nav-item w-100"><a class="nav-link" href="home-2.html">Home 2</a></li>
+                <li class="nav-item w-100"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item dropdown w-100">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Service <i data-lucide="chevron-down" style="width:14px; height:14px; margin-bottom:-2px;"></i></a>
+                    <ul class="dropdown-menu border-0 shadow-sm text-center w-100">
+                        <li><a class="dropdown-item justify-content-center" href="wedding-catering.html">Wedding Catering</a></li>
+                        <li><a class="dropdown-item justify-content-center" href="event-catering.html">Event Catering</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown w-100">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Explore <i data-lucide="chevron-down" style="width:14px; height:14px; margin-bottom:-2px;"></i></a>
+                    <ul class="dropdown-menu border-0 shadow-sm text-center w-100">
+                        <li><a class="dropdown-item justify-content-center" href="menu.html">Our Menus</a></li>
+                        <li><a class="dropdown-item justify-content-center" href="packages.html">Packages</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item w-100"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                <li class="nav-item w-100"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item d-flex align-items-center justify-content-center gap-2 mt-4 w-100">
+                    <button class="btn btn-sm btn-outline-secondary rounded-circle d-flex align-items-center justify-content-center p-2" style="width:36px; height:36px;" onclick="toggleTheme()">
+                        <i data-lucide="moon" class="theme-icon" style="width:16px;"></i>
+                    </button>
+                    <button class="btn btn-sm btn-outline-secondary rounded-circle d-flex align-items-center justify-content-center p-2" style="width:36px; height:36px;" onclick="toggleRTL()">
+                        <i data-lucide="arrow-left-right" style="width:16px;"></i>
+                    </button>
+                </li>
+                <li class="nav-item mt-3 w-100">
+                    <a href="login.html" class="btn-luxury w-100 text-center justify-content-center">LOGIN</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+        <!-- Section 1: Modern Editorial Hero -->
+        <section class="editorial-hero section-padding" style="min-height: 100vh; display: flex; align-items: center;">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-5 order-2 order-lg-1" data-aos="fade-right">
+                        <span class="text-secondary font-body fw-medium text-uppercase tracking-wide mb-3 d-block">Editorial Perfection</span>
+                        <h1 class="display-3 font-heading text-dark fw-medium mb-4 split-text">Artistry in Every Bite.</h1>
+                        <p class="lead text-muted mb-5 font-body">A modern approach to luxury catering, focusing on aesthetic presentation and unparalleled flavor profiles.</p>
+                        <a href="menu.html" class="btn-luxury">View Signature Menu</a>
+                    </div>
+                    <div class="col-lg-7 order-1 order-lg-2 position-relative" data-aos="fade-left">
+                        <div class="row g-4" style="transform: perspective(1000px) rotateY(-10deg) rotateX(5deg); transform-style: preserve-3d; transition: all 0.5s ease;">
+                            <div class="col-6 pt-5">
+                                <img src="assets/images/home2-hero1.png" class="img-fluid rounded-4 shadow-lg tilt-card mb-4" alt="Hero 1" style="transform: translateZ(30px);">
+                                <img src="assets/images/home2-hero3.png" class="img-fluid rounded-4 shadow-lg tilt-card" alt="Hero 3" style="transform: translateZ(10px);">
+                            </div>
+                            <div class="col-6 pb-5">
+                                <img src="assets/images/home2-hero2.png" class="img-fluid rounded-4 shadow-lg tilt-card mb-4" alt="Hero 2" style="transform: translateZ(40px);">
+                                <img src="assets/images/home2-hero4.png" class="img-fluid rounded-4 shadow-lg tilt-card" alt="Hero 4" style="transform: translateZ(20px);">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Chef Showcase -->
+        <section class="section-padding bg-dark text-white text-center">
+            <div class="container">
+                <h5 class="text-secondary font-accent mb-3" data-aos="fade-up">The Artists</h5>
+                <h2 class="display-5 font-heading text-white mb-5 split-text">Master Chefs</h2>
+                
+                <div class="row justify-content-center g-4">
+                    <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="card border-0 bg-transparent text-white tilt-card group">
+                            <div class="rounded-circle overflow-hidden mx-auto mb-4 border border-3 border-secondary" style="width:200px; height:200px;">
+                                <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=600&auto=format&fit=crop" class="w-100 h-100 object-fit-cover transition-transform" style="transition: transform 0.5s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'" alt="Chef">
+                            </div>
+                            <h4 class="font-heading text-primary">Antoine Dubois</h4>
+                            <p class="text-secondary font-accent fst-italic">Executive Chef</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="card border-0 bg-transparent text-white tilt-card group">
+                            <div class="rounded-circle overflow-hidden mx-auto mb-4 border border-3 border-secondary" style="width:200px; height:200px;">
+                                <img src="assets/images/Maria Rossi.png" class="w-100 h-100 object-fit-cover transition-transform" style="transition: transform 0.5s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'" alt="Maria Rossi">
+                            </div>
+                            <h4 class="font-heading text-primary">Maria Rossi</h4>
+                            <p class="text-secondary font-accent fst-italic">Head Pastry Chef</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="card border-0 bg-transparent text-white tilt-card group">
+                            <div class="rounded-circle overflow-hidden mx-auto mb-4 border border-3 border-secondary" style="width:200px; height:200px;">
+                                <img src="https://images.unsplash.com/photo-1581349485608-9469926a8e5e?q=80&w=600&auto=format&fit=crop" class="w-100 h-100 object-fit-cover transition-transform" style="transition: transform 0.5s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'" alt="Chef">
+                            </div>
+                            <h4 class="font-heading text-primary">Marco Bianchi</h4>
+                            <p class="text-secondary font-accent fst-italic">Sous Chef</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="card border-0 bg-transparent text-white tilt-card group">
+                            <div class="rounded-circle overflow-hidden mx-auto mb-4 border border-3 border-secondary" style="width:200px; height:200px;">
+                                <img src="https://images.unsplash.com/photo-1566554273541-37a9ca77b91f?q=80&w=600&auto=format&fit=crop" class="w-100 h-100 object-fit-cover transition-transform" style="transition: transform 0.5s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'" alt="Chef">
+                            </div>
+                            <h4 class="font-heading text-primary">Elena Silva</h4>
+                            <p class="text-secondary font-accent fst-italic">Culinary Director</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Premium Statistics -->
+        <section class="section-padding bg-light">
+            <div class="container">
+                <div class="row text-center g-4">
+                    <div class="col-lg-3 col-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="stats-number"><span class="count-up" data-count="15">0</span>+</div>
+                        <p class="text-uppercase fw-medium text-muted small mt-2">Years Experience</p>
+                    </div>
+                    <div class="col-lg-3 col-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="stats-number"><span class="count-up" data-count="1200">0</span>+</div>
+                        <p class="text-uppercase fw-medium text-muted small mt-2">Events Catered</p>
+                    </div>
+                    <div class="col-lg-3 col-6" data-aos="fade-up" data-aos-delay="300">
+                        <div class="stats-number"><span class="count-up" data-count="45">0</span>+</div>
+                        <p class="text-uppercase fw-medium text-muted small mt-2">Master Chefs</p>
+                    </div>
+                    <div class="col-lg-3 col-6" data-aos="fade-up" data-aos-delay="400">
+                        <div class="stats-number"><span class="count-up" data-count="5000">0</span>+</div>
+                        <p class="text-uppercase fw-medium text-muted small mt-2">Happy Clients</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Featured Menus -->
+        <section class="section-padding position-relative overflow-hidden">
+            <div class="container">
+                <div class="d-flex justify-content-between align-items-end mb-5" data-aos="fade-up">
+                    <div>
+                        <h5 class="text-secondary font-accent">Culinary Masterpieces</h5>
+                        <h2 class="display-5 font-heading text-dark mb-0 split-text">Featured Menus</h2>
+                    </div>
+                    <a href="menu.html" class="text-primary text-decoration-none fw-medium text-uppercase d-none d-md-block">View All <i data-lucide="arrow-right" class="ms-1" style="width:16px;"></i></a>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Menu Item -->
+                    <div class="col-lg-6" data-aos="fade-up">
+                        <div class="d-flex align-items-center gap-4 bg-white p-4 rounded-4 shadow-sm tilt-card h-100">
+                            <img src="assets/images/Truffle Arancini.png" class="rounded-circle" style="width:100px; height:100px; object-fit:cover;" alt="Starter">
+                            <div class="flex-grow-1">
+                                <div class="d-flex justify-content-between align-items-center mb-2 border-bottom border-secondary border-opacity-25 pb-2">
+                                    <h5 class="font-heading mb-0">Truffle Arancini</h5>
+                                    <span class="text-secondary fw-medium">$24</span>
+                                </div>
+                                <p class="text-muted small mb-0 font-body">Crispy risotto balls, wild mushrooms, black truffle aioli, parmesan.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Menu Item -->
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="d-flex align-items-center gap-4 bg-white p-4 rounded-4 shadow-sm tilt-card h-100">
+                            <img src="assets/images/Wagyu Beef Tenderloin.png" class="rounded-circle" style="width:100px; height:100px; object-fit:cover;" alt="Main">
+                            <div class="flex-grow-1">
+                                <div class="d-flex justify-content-between align-items-center mb-2 border-bottom border-secondary border-opacity-25 pb-2">
+                                    <h5 class="font-heading mb-0">Wagyu Beef Tenderloin</h5>
+                                    <span class="text-secondary fw-medium">$65</span>
+                                </div>
+                                <p class="text-muted small mb-0 font-body">Potato pave, charred asparagus, red wine reduction.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Menu Item -->
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="d-flex align-items-center gap-4 bg-white p-4 rounded-4 shadow-sm tilt-card h-100">
+                            <img src="assets/images/Golden Sphere Dessert.png" class="rounded-circle" style="width:100px; height:100px; object-fit:cover;" alt="Dessert">
+                            <div class="flex-grow-1">
+                                <div class="d-flex justify-content-between align-items-center mb-2 border-bottom border-secondary border-opacity-25 pb-2">
+                                    <h5 class="font-heading mb-0">Golden Sphere Dessert</h5>
+                                    <span class="text-secondary fw-medium">$28</span>
+                                </div>
+                                <p class="text-muted small mb-0 font-body">Chocolate mousse, hazelnut praline, edible gold leaf.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Menu Item -->
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+                        <div class="d-flex align-items-center gap-4 bg-white p-4 rounded-4 shadow-sm tilt-card h-100">
+                            <img src="assets/images/Champagne Velvet.png" class="rounded-circle" style="width:100px; height:100px; object-fit:cover; object-position: center 20%;" alt="Beverage">
+                            <div class="flex-grow-1">
+                                <div class="d-flex justify-content-between align-items-center mb-2 border-bottom border-secondary border-opacity-25 pb-2">
+                                    <h5 class="font-heading mb-0">Champagne Velvet</h5>
+                                    <span class="text-secondary fw-medium">$18</span>
+                                </div>
+                                <p class="text-muted small mb-0 font-body">Premium champagne, raspberry liqueur, gold dust.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4 d-md-none">
+                    <a href="menu.html" class="btn-outline-luxury">View All Menus</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Luxury Gallery -->
+        <section class="section-padding bg-dark">
+            <div class="container-fluid px-lg-5">
+                <div class="text-center mb-5" data-aos="fade-up">
+                    <h5 class="text-secondary font-accent">Visuals</h5>
+                    <h2 class="display-5 font-heading text-white split-text">Luxury Gallery</h2>
+                </div>
+                
+                <div class="row g-4">
+                    <!-- Image 1 -->
+                    <div class="col-lg-6 col-md-12" data-aos="fade-up" data-aos-delay="100">
+                        <a href="assets/images/luxury1.png" class="glightbox">
+                            <div class="position-relative overflow-hidden group rounded-4 shadow-sm" style="height: 350px;">
+                                <img src="assets/images/luxury1.png" class="w-100 h-100 object-fit-cover transition-transform" style="transition: transform 0.5s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'" alt="Gallery 1">
+                                <div class="position-absolute w-100 h-100 top-0 start-0 bg-dark bg-opacity-50 opacity-0 transition-opacity d-flex align-items-center justify-content-center" style="transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0'">
+                                    <i data-lucide="zoom-in" class="text-white"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <!-- Image 2 -->
+                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                        <a href="assets/images/luxury4.png" class="glightbox">
+                            <div class="position-relative overflow-hidden group rounded-4 shadow-sm" style="height: 350px;">
+                                <img src="assets/images/luxury4.png" class="w-100 h-100 object-fit-cover transition-transform" style="transition: transform 0.5s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'" alt="Gallery 2">
+                                <div class="position-absolute w-100 h-100 top-0 start-0 bg-dark bg-opacity-50 opacity-0 transition-opacity d-flex align-items-center justify-content-center" style="transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0'">
+                                    <i data-lucide="zoom-in" class="text-white"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <!-- Image 3 -->
+                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                        <a href="assets/images/luxury3.png" class="glightbox">
+                            <div class="position-relative overflow-hidden group rounded-4 shadow-sm" style="height: 350px;">
+                                <img src="assets/images/luxury3.png" class="w-100 h-100 object-fit-cover transition-transform" style="transition: transform 0.5s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'" alt="Gallery 3">
+                                <div class="position-absolute w-100 h-100 top-0 start-0 bg-dark bg-opacity-50 opacity-0 transition-opacity d-flex align-items-center justify-content-center" style="transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0'">
+                                    <i data-lucide="zoom-in" class="text-white"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <!-- Image 4 -->
+                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                        <a href="assets/images/luxury2.png" class="glightbox">
+                            <div class="position-relative overflow-hidden group rounded-4 shadow-sm" style="height: 350px;">
+                                <img src="assets/images/luxury2.png" class="w-100 h-100 object-fit-cover transition-transform" style="transition: transform 0.5s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'" alt="Gallery 4">
+                                <div class="position-absolute w-100 h-100 top-0 start-0 bg-dark bg-opacity-50 opacity-0 transition-opacity d-flex align-items-center justify-content-center" style="transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0'">
+                                    <i data-lucide="zoom-in" class="text-white"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <!-- Image 5 -->
+                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="500">
+                        <a href="assets/images/luxury5.png" class="glightbox">
+                            <div class="position-relative overflow-hidden group rounded-4 shadow-sm" style="height: 350px;">
+                                <img src="assets/images/luxury5.png" class="w-100 h-100 object-fit-cover transition-transform" style="transition: transform 0.5s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'" alt="Gallery 5">
+                                <div class="position-absolute w-100 h-100 top-0 start-0 bg-dark bg-opacity-50 opacity-0 transition-opacity d-flex align-items-center justify-content-center" style="transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0'">
+                                    <i data-lucide="zoom-in" class="text-white"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <!-- Image 6 -->
+                    <div class="col-lg-6 col-md-12" data-aos="fade-up" data-aos-delay="600">
+                        <a href="assets/images/luxury6.png" class="glightbox">
+                            <div class="position-relative overflow-hidden group rounded-4 shadow-sm" style="height: 350px;">
+                                <img src="assets/images/luxury6.png" class="w-100 h-100 object-fit-cover transition-transform" style="transition: transform 0.5s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'" alt="Gallery 6">
+                                <div class="position-absolute w-100 h-100 top-0 start-0 bg-dark bg-opacity-50 opacity-0 transition-opacity d-flex align-items-center justify-content-center" style="transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0'">
+                                    <i data-lucide="zoom-in" class="text-white"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Luxury CTA -->
+        <section class="py-5 position-relative">
+            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: var(--gradient-luxury); opacity: 0.1;"></div>
+            <div class="container py-5 text-center position-relative z-1" data-aos="zoom-in">
+                <h2 class="display-4 font-heading text-primary mb-4 split-text">Create Unforgettable Memories</h2>
+                <p class="lead text-dark mb-5 mx-auto font-body" style="max-width: 600px;">Secure our premium catering services for your next grand event and impress your guests with royal hospitality.</p>
+                <a href="contact.html" class="btn-luxury">Book Consultation</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+        <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container pt-4">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h3 class="font-heading text-primary mb-4 d-flex align-items-center gap-2"><img src="assets/images/website-logo.svg" alt="Logo" class="website-logo" style="height:80px; width:auto; object-fit:contain;">Royal Feast</h3>
+                    <p class="text-white-50">Crafting unforgettable culinary experiences for your most cherished moments. Premium catering for luxury weddings and corporate events.</p>
+                    <div class="d-flex gap-4 mt-4 align-items-center">
+                        <a href="#" class="text-white text-decoration-none hover-primary transition-all">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" class="text-white text-decoration-none hover-primary transition-all">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="#" class="text-white text-decoration-none hover-primary transition-all" title="X">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>
+                        </a>
+                        <a href="#" class="text-white text-decoration-none hover-primary transition-all">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.1c.3-1.4 1.4-2.5 2.8-2.8C8 4 12 4 12 4s4 0 6.7.3c1.4.3 2.5 1.4 2.8 2.8.3 1.8.3 4.9.3 4.9s0 3.1-.3 4.9c-.3 1.4-1.4 2.5-2.8 2.8-2.7.3-6.7.3-6.7.3s-4 0-6.7-.3c-1.4-.3-2.5-1.4-2.8-2.8C2 15 2 11.9 2 11.9s0-3.1.5-4.8z"/><path d="m9.5 15.5 6-3.5-6-3.5z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="font-accent text-secondary mb-4">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none hover-primary transition-all">About Us</a></li>
+                        <li class="mb-2"><a href="menu.html" class="text-white-50 text-decoration-none hover-primary transition-all">Our Menus</a></li>
+                        <li class="mb-2"><a href="gallery.html" class="text-white-50 text-decoration-none hover-primary transition-all">Gallery</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-white-50 text-decoration-none hover-primary transition-all">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="font-accent text-secondary mb-4">Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="wedding-catering.html" class="text-white-50 text-decoration-none hover-primary transition-all">Wedding</a></li>
+                        <li class="mb-2"><a href="event-catering.html" class="text-white-50 text-decoration-none hover-primary transition-all">Corporate</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-primary transition-all">Private Parties</a></li>
+                        <li class="mb-2"><a href="packages.html" class="text-white-50 text-decoration-none hover-primary transition-all">Packages</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="font-accent text-secondary mb-4">Newsletter</h5>
+                    <p class="text-white-50">Subscribe to get the latest updates and exclusive offers.</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control bg-transparent text-white border-secondary shadow-none" placeholder="Email Address">
+                        <button class="btn btn-secondary text-dark fw-medium" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary opacity-25 my-4">
+            <div class="text-center text-white-50">
+                <small>&copy; 2026 Royal Feast Catering. All Rights Reserved.</small>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+    <!-- CountUp.js Script -->
+    <script type="module">
+        import { CountUp } from 'https://cdnjs.cloudflare.com/ajax/libs/countup.js/2.8.0/countUp.min.js';
+        
+        document.addEventListener('DOMContentLoaded', () => {
+            const elements = document.querySelectorAll('.count-up');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const target = entry.target;
+                        const countTo = target.getAttribute('data-count');
+                        let countUp = new CountUp(target, countTo, { duration: 3 });
+                        if (!countUp.error) {
+                            countUp.start();
+                        } else {
+                            console.error(countUp.error);
+                        }
+                        observer.unobserve(target);
+                    }
+                });
+            }, { threshold: 0.5 });
+            
+            elements.forEach(el => observer.observe(el));
+        });
+    </script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const lightbox = GLightbox({
+                selector: '.glightbox',
+                touchNavigation: true,
+                loop: true,
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,605 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --primary: #8B5E3C;
+    --secondary: #D4AF37;
+    --accent: #8E2430;
+    --bg-light: #FFF9F3;
+    --dark: #2B1D17;
+    --card-bg: #FFFFFF;
+    --gradient-luxury: linear-gradient(135deg, #D4AF37, #8E2430, #8B5E3C);
+
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Poppins', sans-serif;
+    --font-accent: 'Cormorant Garamond', serif;
+
+    --transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    --shadow-soft: 0 10px 40px rgba(43, 29, 23, 0.08);
+    --shadow-hover: 0 15px 50px rgba(43, 29, 23, 0.15);
+
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --radius-pill: 50px;
+}
+
+html {
+    scroll-behavior: initial;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg-light);
+    color: var(--dark);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+[dir="rtl"] {
+    text-align: right;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    color: var(--dark);
+    font-weight: 500;
+}
+
+.font-accent {
+    font-family: var(--font-accent);
+}
+
+.text-primary {
+    color: var(--primary) !important;
+}
+
+.text-secondary {
+    color: var(--secondary) !important;
+}
+
+.text-accent {
+    color: var(--accent) !important;
+}
+
+.bg-primary {
+    background-color: var(--primary) !important;
+}
+
+.bg-secondary {
+    background-color: var(--secondary) !important;
+}
+
+.bg-accent {
+    background-color: var(--accent) !important;
+}
+
+.bg-dark {
+    background-color: var(--dark) !important;
+}
+
+/* Buttons */
+.btn-luxury {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 30px;
+    background: var(--primary);
+    color: #fff;
+    font-family: var(--font-body);
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    border-radius: var(--radius-pill);
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    transition: var(--transition);
+    border: 2px solid transparent;
+    text-decoration: none;
+}
+
+.btn-luxury::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--gradient-luxury);
+    z-index: -1;
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.btn-luxury:hover {
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
+}
+
+.btn-luxury:hover::before {
+    opacity: 1;
+}
+
+.btn-luxury:focus {
+    outline: none !important;
+    box-shadow: 0 0 0 0.25rem rgba(139, 94, 60, 0.25) !important;
+}
+
+.btn-outline-luxury {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 30px;
+    background: transparent;
+    color: var(--primary);
+    font-family: var(--font-body);
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    border-radius: var(--radius-pill);
+    border: 2px solid var(--primary);
+    transition: var(--transition);
+    text-decoration: none;
+}
+
+.btn-outline-luxury:hover {
+    background: var(--primary);
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
+}
+
+.btn-outline-luxury:focus {
+    outline: none !important;
+    box-shadow: 0 0 0 0.25rem rgba(139, 94, 60, 0.25) !important;
+}
+
+/* Glassmorphism Navbar */
+.navbar-luxury {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: var(--transition);
+    padding: 10px 0;
+    background: rgba(255, 249, 243, 0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(139, 94, 60, 0.1);
+}
+
+.navbar-luxury.scrolled {
+    box-shadow: var(--shadow-soft);
+}
+
+.navbar-brand {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: var(--primary);
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.navbar-brand:hover,
+.navbar-brand:focus {
+    color: var(--primary) !important;
+    opacity: 1 !important;
+}
+
+.nav-link {
+    font-family: var(--font-body);
+    font-weight: 500;
+    color: var(--dark) !important;
+    margin: 0 10px;
+    position: relative;
+    transition: var(--transition);
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+.navbar-dark-text .nav-link {
+    color: var(--dark) !important;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--secondary);
+    transition: var(--transition);
+}
+
+[dir="rtl"] .nav-link::after {
+    left: auto;
+    right: 0;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary) !important;
+}
+
+.dropdown-toggle::after {
+    display: none !important;
+}
+
+/* Loader */
+.luxury-loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: var(--bg-light);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.loader-plate {
+    width: 80px;
+    height: 80px;
+    border: 3px solid var(--secondary);
+    border-radius: 50%;
+    border-top-color: transparent;
+    animation: spin 1.5s linear infinite;
+    position: relative;
+}
+
+.loader-plate::before {
+    content: '';
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    border: 2px solid var(--primary);
+    border-radius: 50%;
+    border-bottom-color: transparent;
+    animation: spin 2s linear infinite reverse;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+/* RTL Enhancements */
+[dir="rtl"] {
+    text-align: right;
+}
+
+[dir="rtl"] .me-2,
+[dir="rtl"] .me-3,
+[dir="rtl"] .me-4 {
+    margin-right: 0 !important;
+    margin-left: 0.5rem !important;
+    /* Approximation for flipping margins */
+}
+
+[dir="rtl"] .ms-auto {
+    margin-left: 0 !important;
+    margin-right: auto !important;
+}
+
+[dir="rtl"] .me-auto {
+    margin-right: 0 !important;
+    margin-left: auto !important;
+}
+
+[dir="rtl"] i[data-lucide="arrow-right"],
+[dir="rtl"] i[data-lucide="chevron-right"] {
+    transform: rotate(180deg);
+}
+
+[dir="rtl"] .offcanvas {
+    direction: rtl;
+}
+
+[dir="rtl"] .swiper {
+    direction: rtl;
+}
+
+[dir="rtl"] .text-start {
+    text-align: right !important;
+}
+
+[dir="rtl"] .border-start {
+    border-left: none !important;
+    border-right: 4px solid;
+}
+
+[dir="rtl"] .border-primary {
+    border-right-color: var(--primary) !important;
+}
+
+[dir="rtl"] .border-secondary {
+    border-right-color: var(--secondary) !important;
+}
+
+[dir="rtl"] .border-dark {
+    border-right-color: var(--dark) !important;
+}
+
+/* Navbar Alignment Fix */
+@media (min-width: 992px) {
+    .navbar-nav {
+        flex-direction: row;
+        flex-wrap: nowrap !important;
+        align-items: center;
+    }
+}
+
+.nav-item {
+    position: relative;
+}
+
+/* 100% Bright and Dark Theme Support */
+[data-theme="dark"] {
+    --bg-light: #110C09 !important;
+    --dark: #FFF9F3 !important;
+    --card-bg: #1A120E !important;
+    --text-color: #FFF9F3 !important;
+    --secondary: #E8B885 !important;
+    color: var(--text-color);
+}
+
+[data-theme="dark"] body {
+    background-color: #110C09;
+    color: var(--dark);
+}
+
+[data-theme="dark"] .bg-light {
+    background-color: #110C09 !important;
+    color: var(--dark) !important;
+}
+
+[data-theme="dark"] .bg-white {
+    background-color: var(--card-bg) !important;
+    color: var(--dark) !important;
+}
+
+[data-theme="dark"] .bg-dark {
+    background-color: #110C09 !important;
+    color: var(--dark) !important;
+}
+
+[data-theme="dark"] .text-dark {
+    color: var(--dark) !important;
+}
+
+[data-theme="dark"] .text-muted {
+    color: rgba(255, 249, 243, 0.7) !important;
+}
+
+[data-theme="dark"] .card,
+[data-theme="dark"] .auth-card {
+    background-color: var(--card-bg) !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+[data-theme="dark"] .navbar {
+    background-color: var(--bg-light) !important;
+}
+
+[data-theme="dark"] .mega-menu {
+    background-color: var(--card-bg) !important;
+    color: var(--dark) !important;
+}
+
+[data-theme="dark"] .accordion-luxury .accordion-button {
+    background: var(--card-bg);
+    color: var(--dark);
+}
+
+[data-theme="dark"] .accordion-luxury .accordion-body {
+    background: var(--card-bg);
+    color: var(--dark);
+}
+
+[data-theme="dark"] .form-control-luxury-light {
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+}
+
+[data-theme="dark"] .dropdown-menu {
+    background-color: var(--card-bg) !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+[data-theme="dark"] .dropdown-item {
+    color: var(--dark) !important;
+}
+
+[data-theme="dark"] .dropdown-item:hover,
+[data-theme="dark"] .dropdown-item:focus {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--primary) !important;
+}
+
+/* Fix visibility of text-secondary on dark backgrounds in bright mode */
+.bg-dark .text-secondary,
+.text-white .text-secondary,
+footer .text-secondary {
+    color: #E8B885 !important;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+    background-color: var(--bg-light);
+    color: var(--primary);
+}
+
+/* 100% Comprehensive Dark Theme Coverage for Components */
+[data-theme="dark"] .offcanvas,
+[data-theme="dark"] .offcanvas-header,
+[data-theme="dark"] .offcanvas-body {
+    background-color: var(--bg-light) !important;
+    color: var(--dark) !important;
+}
+
+[data-theme="dark"] .offcanvas-header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+[data-theme="dark"] .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+[data-theme="dark"] .form-control,
+[data-theme="dark"] .form-select {
+    background-color: var(--card-bg) !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+    color: var(--dark) !important;
+}
+
+[data-theme="dark"] .form-control:focus,
+[data-theme="dark"] .form-select:focus {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border-color: var(--primary) !important;
+    color: var(--dark) !important;
+    box-shadow: 0 0 0 0.25rem rgba(197, 160, 89, 0.25) !important;
+}
+
+[data-theme="dark"] .form-control::placeholder {
+    color: rgba(255, 249, 243, 0.5) !important;
+}
+
+[data-theme="dark"] .table {
+    color: var(--dark) !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+[data-theme="dark"] .table th,
+[data-theme="dark"] .table td {
+    background-color: var(--card-bg) !important;
+    color: var(--dark) !important;
+}
+
+/* Social Media Hover Effect */
+.hover-primary {
+    color: #FFF !important;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.hover-primary:hover {
+    color: var(--primary) !important;
+    transform: translateY(-3px) scale(1.1);
+}
+
+/* Footer Bright Mode Fix */
+html:not([data-theme="dark"]) footer.bg-dark {
+    background-color: var(--bg-light) !important;
+    color: var(--dark) !important;
+    border-top: 1px solid rgba(139, 94, 60, 0.1);
+}
+
+html:not([data-theme="dark"]) footer.bg-dark .text-white-50 {
+    color: rgba(43, 29, 23, 0.7) !important;
+}
+
+html:not([data-theme="dark"]) footer.bg-dark .text-white {
+    color: var(--dark) !important;
+}
+
+html:not([data-theme="dark"]) footer.bg-dark a.text-white-50:hover,
+html:not([data-theme="dark"]) footer.bg-dark a.text-white:hover {
+    color: var(--primary) !important;
+}
+
+html:not([data-theme="dark"]) footer.bg-dark .form-control {
+    background-color: transparent !important;
+    color: var(--dark) !important;
+    border-color: rgba(43, 29, 23, 0.2) !important;
+}
+
+html:not([data-theme="dark"]) footer.bg-dark .form-control::placeholder {
+    color: rgba(43, 29, 23, 0.5) !important;
+}
+
+/* Website Logo Base */
+.website-logo {
+    transition: all 0.3s ease;
+}
+
+/* Mobile View Center Alignment */
+@media (max-width: 767.98px) {
+    /* 1. Deep Headings Center Alignment */
+    h1, h2, h3, h4, h5, h6, 
+    .font-heading, 
+    [class*="display-"] {
+        text-align: center !important;
+        width: 100% !important;
+        display: block !important;
+        justify-content: center !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    /* 2. Deep Buttons Center Alignment */
+    .btn, 
+    .btn-luxury, 
+    .btn-outline-luxury,
+    button:not(.navbar-toggler):not(.btn-close):not(#theme-toggle):not(#rtl-toggle) {
+        text-align: center !important;
+        justify-content: center !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    /* 3. Force flex containers that wrap buttons to center */
+    .d-flex:has(.btn),
+    .d-flex:has(.btn-luxury),
+    .d-flex:has(.btn-outline-luxury),
+    .d-flex:has(button:not(.navbar-toggler):not(.btn-close)) {
+        justify-content: center !important;
+        width: 100% !important;
+    }
+
+    /* 4. Fallback for flex containers if :has() is not supported by user browser */
+    .hero-section .d-flex.gap-3,
+    main section .d-flex.flex-wrap,
+    .page-header .d-flex {
+        justify-content: center !important;
+        width: 100% !important;
+    }
+
+    /* 5. Center any direct wrappers of buttons or headings if they are left-aligned */
+    .text-start:has(.btn),
+    .text-start:has(h1),
+    .text-start:has(h2),
+    .text-start:has(h3) {
+        text-align: center !important;
+    }
+    
+    /* 6. Footer centering as requested previously to remain intact */
+    footer, footer .text-start, footer .text-end { text-align: center !important; }
+    footer .d-flex { justify-content: center !important; }
+    footer .ms-auto, footer .me-auto { margin-left: auto !important; margin-right: auto !important; }
+}

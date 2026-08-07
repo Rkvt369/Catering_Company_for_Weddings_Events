@@ -1,0 +1,44 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+    <defs>
+        <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#c59b48" />
+            <stop offset="25%" stop-color="#fdf4ba" />
+            <stop offset="50%" stop-color="#b8862d" />
+            <stop offset="75%" stop-color="#fbf5b7" />
+            <stop offset="100%" stop-color="#a67c00" />
+        </linearGradient>
+    </defs>
+    
+    <!-- Outer thin rings -->
+    <circle cx="100" cy="100" r="90" fill="none" stroke="url(#gold)" stroke-width="2"/>
+    <circle cx="100" cy="100" r="82" fill="none" stroke="url(#gold)" stroke-width="1.5" stroke-dasharray="6,6"/>
+
+    <!-- Fork (Left) -->
+    <g transform="translate(60, 95) rotate(-45)">
+        <path d="M -6,-35 L -6,-15 C -6,-5 6,-5 6,-15 L 6,-35 M 0,-35 L 0,-15 M 0,-5 L 0,40" fill="none" stroke="url(#gold)" stroke-width="2" stroke-linecap="round"/>
+        <!-- Handle thicker -->
+        <line x1="0" y1="5" x2="0" y2="45" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Knife (Right) -->
+    <g transform="translate(140, 95) rotate(45)">
+        <path d="M 0,-35 C 8,-25 8,-10 0,0 L 0,45" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+        <!-- Blade fill -->
+        <path d="M 0,-35 C 8,-25 8,-10 0,0 Z" fill="url(#gold)"/>
+    </g>
+
+    <!-- Cloche (Food Cover) -->
+    <path d="M 45,115 C 45,45 155,45 155,115 Z" fill="url(#gold)"/>
+    <!-- Cloche Highlight -->
+    <path d="M 60,105 C 60,60 100,55 100,55" fill="none" stroke="#fff" stroke-width="2" opacity="0.4" stroke-linecap="round"/>
+    <!-- Cloche Base Plate -->
+    <line x1="30" y1="115" x2="170" y2="115" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+    <line x1="40" y1="123" x2="160" y2="123" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/>
+    <!-- Cloche Handle -->
+    <circle cx="100" cy="53" r="8" fill="url(#gold)"/>
+    <path d="M 96,51 A 4 4 0 0 1 102,49" fill="none" stroke="#fff" stroke-width="1.5" opacity="0.6"/> <!-- handle highlight -->
+
+    <!-- Royal Feast Monogram -->
+    <text x="100" y="174" font-family="'Playfair Display', Georgia, serif" font-size="28" font-weight="bold" fill="url(#gold)" text-anchor="middle" letter-spacing="3">R F</text>
+    
+</svg>
