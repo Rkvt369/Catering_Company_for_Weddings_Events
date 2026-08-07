@@ -26,6 +26,14 @@
             color: white;
             box-shadow: none;
         }
+        .form-control-luxury option {
+            background-color: #fff;
+            color: #2b1d17; /* Dark text for contrast in bright mode */
+        }
+        [data-theme="dark"] .form-control-luxury option {
+            background-color: #2b1d17; /* Dark background */
+            color: #fff; /* Light text for contrast in dark mode */
+        }
         .form-control-luxury::placeholder {
             color: rgba(255,255,255,0.5);
         }

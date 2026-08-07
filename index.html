@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
@@ -24,7 +24,7 @@
     <!-- Sticky Glassmorphism Navbar -->
     <nav class="navbar navbar-expand-xl sticky-top navbar-luxury">
         <div class="container">
-            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img src="assets/images/website-logo.svg" alt="Logo" class="website-logo" style="height:60px; width:auto; object-fit:contain;"><span>Royal Feast</span></a>
+            <a class="navbar-brand text-primary d-flex align-items-center gap-2" href="index.html"><img src="assets/images/website-logo.svg" alt="Logo" class="website-logo" style="height:60px; width:auto; object-fit:contain;"><span>Royal Feast</span></a>
             <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
                 <i data-lucide="menu" class="text-dark"></i>
             </button>
@@ -75,19 +75,19 @@
         </div>
                         <div class="offcanvas-body d-flex flex-column align-items-center text-center">
             <ul class="navbar-nav flex-column mb-2 mb-lg-0 w-100 align-items-center text-center">
-                <li class="nav-item w-100"><a class="nav-link" href="index.html">Home 1</a></li>
+                <li class="nav-item w-100"><a class="nav-link active" href="index.html">Home 1</a></li>
                 <li class="nav-item w-100"><a class="nav-link" href="home-2.html">Home 2</a></li>
                 <li class="nav-item w-100"><a class="nav-link" href="about.html">About</a></li>
                 <li class="nav-item dropdown w-100">
-                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Service <i data-lucide="chevron-down" style="width:14px; height:14px; margin-bottom:-2px;"></i></a>
-                    <ul class="dropdown-menu border-0 shadow-sm text-center w-100">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-display="static">Service <i data-lucide="chevron-down" style="width:14px; height:14px; margin-bottom:-2px;"></i></a>
+                    <ul class="dropdown-menu border-0 shadow-none text-center w-100 position-static">
                         <li><a class="dropdown-item justify-content-center" href="wedding-catering.html">Wedding Catering</a></li>
                         <li><a class="dropdown-item justify-content-center" href="event-catering.html">Event Catering</a></li>
                     </ul>
                 </li>
                 <li class="nav-item dropdown w-100">
-                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Explore <i data-lucide="chevron-down" style="width:14px; height:14px; margin-bottom:-2px;"></i></a>
-                    <ul class="dropdown-menu border-0 shadow-sm text-center w-100">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-display="static">Explore <i data-lucide="chevron-down" style="width:14px; height:14px; margin-bottom:-2px;"></i></a>
+                    <ul class="dropdown-menu border-0 shadow-none text-center w-100 position-static">
                         <li><a class="dropdown-item justify-content-center" href="menu.html">Our Menus</a></li>
                         <li><a class="dropdown-item justify-content-center" href="packages.html">Packages</a></li>
                     </ul>
@@ -118,6 +118,11 @@
                     0% { transform: scale(1); }
                     100% { transform: scale(1.1); }
                 }
+                .floating-element-1 { right: 5% !important; }
+                .floating-element-2 { right: 20% !important; }
+                
+                html[dir="rtl"] .floating-element-1 { right: auto !important; left: 5% !important; }
+                html[dir="rtl"] .floating-element-2 { right: auto !important; left: 20% !important; }
             </style>
             <div class="position-absolute w-100 h-100 top-0 start-0 z-0 bg-dark">
                 <img src="assets/images/home1-hero.png" class="w-100 h-100 object-fit-cover" style="filter: brightness(0.4); animation: heroZoom 20s infinite alternate linear;" alt="Royal Feast Hero">
@@ -125,23 +130,29 @@
             
             <div class="container position-relative z-1 pt-5">
                 <div class="row align-items-center">
-                    <div class="col-lg-8" data-aos="fade-up">
+                    <div class="col-lg-8 text-center text-lg-start" data-aos="fade-up">
                         <span class="text-secondary font-body fw-medium text-uppercase tracking-wide mb-3 d-block">Premium Culinary Experience</span>
                         <h1 class="display-2 font-heading text-white fw-medium mb-4 split-text">Exquisite Catering For Your Royal Feast</h1>
-                        <p class="lead text-white-50 mb-5 font-accent fs-4" style="max-width: 600px;">Elevate your wedding or corporate event with our master chefs, luxury presentation, and unforgettable flavors.</p>
-                        <div class="d-flex gap-3 flex-wrap">
+                        <p class="lead text-white mb-5 font-accent fs-4 mx-auto mx-lg-0" style="max-width: 600px; text-shadow: 1px 1px 4px rgba(0,0,0,0.6);">Elevate your wedding or corporate event with our master chefs, luxury presentation, and unforgettable flavors.</p>
+                        <div class="d-flex gap-3 flex-wrap justify-content-center justify-content-lg-start">
                             <a href="contact.html" class="btn-luxury">Request Quote</a>
                             <a href="menu.html" class="btn-outline-luxury text-white border-white">Explore Menus</a>
+                        </div>
+                        
+                        <!-- Mobile/Tablet Images -->
+                        <div class="d-flex justify-content-center align-items-center gap-4 mt-5 pt-4 d-lg-none" data-aos="fade-up" data-aos-delay="100">
+                            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1000&auto=format&fit=crop" class="rounded-circle border border-4 border-secondary shadow-lg" style="width: 140px; height: 140px; object-fit: cover;" alt="Chef Setup">
+                            <img src="assets/images/luxury plate.png" class="rounded-circle border border-3 border-white shadow-lg" style="width: 110px; height: 110px; object-fit: cover;" alt="Luxury Plate">
                         </div>
                     </div>
                 </div>
             </div>
 
             <!-- Floating Elements -->
-            <div class="position-absolute top-50 end-0 translate-middle-y d-none d-lg-block floating-element-1" style="z-index: 2; right: 5% !important;">
+            <div class="position-absolute top-50 translate-middle-y d-none d-lg-block floating-element-1" style="z-index: 2;">
                 <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1000&auto=format&fit=crop" class="rounded-circle border border-5 border-secondary shadow-lg" style="width: 300px; height: 300px; object-fit: cover;" alt="Chef Setup">
             </div>
-            <div class="position-absolute bottom-0 end-0 mb-5 d-none d-lg-block floating-element-2" style="z-index: 2; right: 20% !important;">
+            <div class="position-absolute bottom-0 mb-5 d-none d-lg-block floating-element-2" style="z-index: 2;">
                 <img src="assets/images/luxury plate.png" class="rounded-circle border border-3 border-white shadow-lg" style="width: 250px; height: 250px; object-fit: cover;" alt="Luxury Plate">
             </div>
         </section>
@@ -154,44 +165,59 @@
                     <h2 class="display-5 font-heading text-dark split-text">Our Signature Catering</h2>
                 </div>
                 
+                <style>
+                    .discover-link { display: inline-flex; align-items: center; transition: all 0.3s ease; }
+                    .discover-link:hover { opacity: 0.8; }
+                    .discover-link i { transition: transform 0.3s ease; }
+                    .discover-link:hover i { transform: translateX(6px); }
+                </style>
+                
                 <div class="row g-4">
-                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="col-xl-3 col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="100">
                         <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100 tilt-card">
                             <img src="assets/images/Wedding%20Catering.png" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Wedding Catering">
-                            <div class="card-body p-4 text-center">
+                            <div class="card-body p-4 text-center d-flex flex-column">
                                 <h4 class="font-heading mb-3">Wedding Catering</h4>
                                 <p class="text-muted mb-4">Elegant banquets and luxury buffets designed to make your special day truly unforgettable.</p>
-                                <a href="wedding-catering.html" class="text-primary text-decoration-none fw-medium text-uppercase fs-7">Discover More <i data-lucide="arrow-right" class="ms-1" style="width:16px;"></i></a>
+                                <div class="mt-auto">
+                                    <a href="wedding-catering.html" class="text-primary text-decoration-none fw-medium text-uppercase fs-7 discover-link">Discover More <i data-lucide="arrow-right" class="ms-1" style="width:16px;"></i></a>
+                                </div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="col-xl-3 col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="200">
                         <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100 tilt-card">
                             <img src="assets/images/Corporate%20Events.png" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Corporate Events">
-                            <div class="card-body p-4 text-center">
+                            <div class="card-body p-4 text-center d-flex flex-column">
                                 <h4 class="font-heading mb-3">Corporate Events</h4>
                                 <p class="text-muted mb-4">Sophisticated fine dining and live counters for corporate galas and premium meetings.</p>
-                                <a href="event-catering.html" class="text-primary text-decoration-none fw-medium text-uppercase fs-7">Discover More <i data-lucide="arrow-right" class="ms-1" style="width:16px;"></i></a>
+                                <div class="mt-auto">
+                                    <a href="event-catering.html" class="text-primary text-decoration-none fw-medium text-uppercase fs-7 discover-link">Discover More <i data-lucide="arrow-right" class="ms-1" style="width:16px;"></i></a>
+                                </div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="col-xl-3 col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="300">
                         <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100 tilt-card">
                             <img src="assets/images/Private%20Parties.png" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Private Parties">
-                            <div class="card-body p-4 text-center">
+                            <div class="card-body p-4 text-center d-flex flex-column">
                                 <h4 class="font-heading mb-3">Private Parties</h4>
                                 <p class="text-muted mb-4">Birthday catering, engagement parties, and intimate gatherings with customized menus.</p>
-                                <a href="#" class="text-primary text-decoration-none fw-medium text-uppercase fs-7">Discover More <i data-lucide="arrow-right" class="ms-1" style="width:16px;"></i></a>
+                                <div class="mt-auto">
+                                    <a href="#" class="text-primary text-decoration-none fw-medium text-uppercase fs-7 discover-link">Discover More <i data-lucide="arrow-right" class="ms-1" style="width:16px;"></i></a>
+                                </div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="col-xl-3 col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="400">
                         <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100 tilt-card">
                             <img src="assets/images/Gala%20Dinners.png" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Gala Dinners">
-                            <div class="card-body p-4 text-center">
+                            <div class="card-body p-4 text-center d-flex flex-column">
                                 <h4 class="font-heading mb-3">Gala Dinners</h4>
                                 <p class="text-muted mb-4">Exclusive dining experiences tailored for high-end charity events and VIP gatherings.</p>
-                                <a href="menu.html" class="text-primary text-decoration-none fw-medium text-uppercase fs-7">Discover More <i data-lucide="arrow-right" class="ms-1" style="width:16px;"></i></a>
+                                <div class="mt-auto">
+                                    <a href="menu.html" class="text-primary text-decoration-none fw-medium text-uppercase fs-7 discover-link">Discover More <i data-lucide="arrow-right" class="ms-1" style="width:16px;"></i></a>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -249,11 +275,6 @@
                     <div class="col-lg-6" data-aos="fade-left">
                         <div class="position-relative">
                             <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?q=80&w=1000&auto=format&fit=crop" class="img-fluid rounded-4 shadow-lg border border-5 border-secondary" alt="Chef Preparing Food">
-                            <!-- Floating Badge -->
-                            <div class="position-absolute bottom-0 start-0 translate-middle bg-white text-dark p-4 rounded-circle shadow-lg text-center" style="width: 150px; height: 150px; display:flex; flex-direction:column; justify-content:center; align-items:center;">
-                                <span class="fs-2 fw-medium text-primary font-heading">15+</span>
-                                <span class="fs-7 text-uppercase fw-medium text-muted">Years Exp.</span>
-                            </div>
                         </div>
                     </div>
                 </div>
@@ -270,12 +291,12 @@
                 
                 <div class="row g-4 justify-content-center">
                     <!-- Silver -->
-                    <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="col-xl-4 col-lg-6 col-md-6" data-aos="zoom-in" data-aos-delay="100">
                         <div class="card h-100 border-0 rounded-4 shadow-sm text-center p-4 tilt-card bg-white position-relative overflow-hidden">
                             <h4 class="font-heading mb-1">Silver</h4>
                             <p class="text-muted small mb-4">Perfect for intimate gatherings.</p>
                             <h3 class="font-heading text-primary mb-4">$50 <span class="fs-6 text-muted font-body fw-normal">/ guest</span></h3>
-                            <ul class="list-unstyled mb-4 text-start small">
+                            <ul class="list-unstyled mb-4 text-start small d-inline-block mx-auto">
                                 <li class="mb-2"><i data-lucide="check-circle-2" class="text-secondary me-2" style="width:16px;"></i> 3 Starters</li>
                                 <li class="mb-2"><i data-lucide="check-circle-2" class="text-secondary me-2" style="width:16px;"></i> 2 Main Courses</li>
                                 <li class="mb-2"><i data-lucide="check-circle-2" class="text-secondary me-2" style="width:16px;"></i> 1 Dessert</li>
@@ -285,13 +306,13 @@
                         </div>
                     </div>
                     <!-- Gold -->
-                    <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="col-xl-4 col-lg-6 col-md-6" data-aos="zoom-in" data-aos-delay="200">
                         <div class="card h-100 border-0 rounded-4 shadow-lg text-center p-4 tilt-card position-relative overflow-hidden" style="background: var(--dark); color: white;">
                             <div class="position-absolute top-0 end-0 bg-secondary text-white px-3 py-1 rounded-bottom-start small fw-medium">Popular</div>
                             <h4 class="font-heading mb-1 text-secondary">Gold</h4>
                             <p class="text-white-50 small mb-4">Ideal for wedding receptions.</p>
                             <h3 class="font-heading text-secondary mb-4">$85 <span class="fs-6 text-white-50 font-body fw-normal">/ guest</span></h3>
-                            <ul class="list-unstyled mb-4 text-start small">
+                            <ul class="list-unstyled mb-4 text-start small d-inline-block mx-auto">
                                 <li class="mb-2"><i data-lucide="check-circle-2" class="text-secondary me-2" style="width:16px;"></i> 5 Starters</li>
                                 <li class="mb-2"><i data-lucide="check-circle-2" class="text-secondary me-2" style="width:16px;"></i> 4 Main Courses</li>
                                 <li class="mb-2"><i data-lucide="check-circle-2" class="text-secondary me-2" style="width:16px;"></i> 3 Desserts</li>
@@ -301,12 +322,12 @@
                         </div>
                     </div>
                     <!-- Royal -->
-                    <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="col-xl-4 col-lg-6 col-md-6" data-aos="zoom-in" data-aos-delay="300">
                         <div class="card h-100 border-0 rounded-4 shadow-sm text-center p-4 tilt-card bg-white position-relative overflow-hidden">
                             <h4 class="font-heading mb-1 text-primary">Royal</h4>
                             <p class="text-muted small mb-4">A grand luxury experience.</p>
                             <h3 class="font-heading text-primary mb-4">$150 <span class="fs-6 text-muted font-body fw-normal">/ guest</span></h3>
-                            <ul class="list-unstyled mb-4 text-start small">
+                            <ul class="list-unstyled mb-4 text-start small d-inline-block mx-auto">
                                 <li class="mb-2"><i data-lucide="check-circle-2" class="text-secondary me-2" style="width:16px;"></i> 8 Starters</li>
                                 <li class="mb-2"><i data-lucide="check-circle-2" class="text-secondary me-2" style="width:16px;"></i> 6 Main Courses</li>
                                 <li class="mb-2"><i data-lucide="check-circle-2" class="text-secondary me-2" style="width:16px;"></i> Live Counters</li>
@@ -331,6 +352,13 @@
                     <h2 class="display-5 font-heading text-white split-text">Client Testimonials</h2>
                 </div>
                 
+                <style>
+                    @media (min-width: 768px) and (max-width: 1024px) {
+                        .testimonialSwiper .swiper-slide { height: auto !important; display: flex; }
+                        .testimonialSwiper .card { height: 100% !important; width: 100%; display: flex; flex-direction: column; justify-content: center; }
+                    }
+                </style>
+
                 <div class="swiper testimonialSwiper">
                     <div class="swiper-wrapper pb-5">
                         <div class="swiper-slide">
@@ -394,15 +422,29 @@
         <section class="py-5 bg-primary position-relative overflow-hidden">
             <div class="container py-5 position-relative z-1">
                 <div class="row justify-content-center">
-                    <div class="col-lg-8 text-center bg-white rounded-4 p-5 shadow-lg position-relative overflow-hidden" data-aos="zoom-in">
+                    <div class="col-11 col-md-10 col-lg-8 text-center bg-white rounded-4 p-4 p-md-5 shadow-lg position-relative overflow-hidden" data-aos="zoom-in">
                         <!-- Luxury Border inside -->
-                        <div class="position-absolute top-0 start-0 w-100 h-100 border border-3 border-secondary rounded-4 m-3" style="width: calc(100% - 2rem) !important; height: calc(100% - 2rem) !important; pointer-events:none;"></div>
+                        <style>
+                            .cta-inner-border {
+                                position: absolute;
+                                top: 1rem; bottom: 1rem; left: 1rem; right: 1rem;
+                                border: 3px solid var(--bs-secondary);
+                                border-radius: 0.75rem;
+                                pointer-events: none;
+                            }
+                            @media (max-width: 767.98px) {
+                                .cta-inner-border {
+                                    top: 0.5rem; bottom: 0.5rem; left: 0.5rem; right: 0.5rem;
+                                }
+                            }
+                        </style>
+                        <div class="cta-inner-border"></div>
                         
-                        <h2 class="display-5 font-heading text-primary mb-3">Ready to Plan Your Event?</h2>
+                        <h2 class="display-5 font-heading text-primary mb-3 mt-2 mt-md-0">Ready to Plan Your Event?</h2>
                         <p class="lead text-muted mb-5">Book a free consultation today and let us create a bespoke culinary journey for your special occasion.</p>
-                        <div class="d-flex gap-3 justify-content-center">
-                            <a href="contact.html" class="btn-luxury">Book Catering</a>
-                            <a href="contact.html" class="btn-outline-luxury">Free Consultation</a>
+                        <div class="d-flex gap-3 justify-content-center flex-column flex-sm-row align-items-center">
+                            <a href="contact.html" class="btn-luxury text-center" style="width: 100%; max-width: 220px;">Book Catering</a>
+                            <a href="contact.html" class="btn-outline-luxury text-center" style="width: 100%; max-width: 220px;">Free Consultation</a>
                         </div>
                     </div>
                 </div>
@@ -461,7 +503,7 @@
             </div>
             <hr class="border-secondary opacity-25 my-4">
             <div class="text-center text-white-50">
-                <small>&copy; 2026 Royal Feast Catering. All Rights Reserved.</small>
+                <small dir="ltr" style="display: inline-block;">&copy; 2026 Royal Feast Catering. All Rights Reserved.</small>
             </div>
         </div>
     </footer>

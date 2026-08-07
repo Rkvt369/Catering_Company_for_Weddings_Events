@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
@@ -82,6 +82,12 @@
         html[dir="rtl"] .me-3 { margin-left: 1rem !important; margin-right: 0 !important; }
         html[dir="rtl"] .ms-2 { margin-right: 0.5rem !important; margin-left: 0 !important; }
         html[dir="rtl"] .form-control { text-align: right !important; }
+        
+        /* Link Hover */
+        a.text-primary:hover {
+            text-decoration: underline !important;
+            opacity: 0.8;
+        }
     </style>
     <link rel="icon" type="image/svg+xml" href="assets/images/website-logo.svg">
 </head>
@@ -109,7 +115,7 @@
                         <div class="p-4 p-sm-5 d-flex flex-column justify-content-center" data-aos="fade-up">
                             <div class="text-center mb-4">
                                 <h3 class="font-heading text-dark d-flex align-items-center justify-content-center mb-3">
-                                    <a href="index.html" class="text-decoration-none d-flex align-items-center gap-2">
+                                    <a href="index.html" class="text-decoration-none d-inline-flex align-items-center justify-content-center gap-2">
                                         <img src="assets/images/website-logo.svg" alt="Logo" class="website-logo" style="height:60px; width:auto; object-fit:contain;"> <span class="text-primary fw-medium" style="letter-spacing: -0.5px;">RoyalFeast</span>
                                     </a>
                                 </h3>
@@ -125,12 +131,12 @@
                                         <i data-lucide="eye-off" style="width:20px; height:20px;"></i>
                                     </button>
                                 </div>
-                                <div class="d-flex justify-content-between align-items-center mb-4">
-                                    <div class="form-check custom-checkbox">
-                                        <input type="checkbox" class="form-check-input border-secondary" id="remember">
-                                        <label class="form-check-label text-muted" style="font-size: 14px;" for="remember">Remember for 30 days</label>
+                                <div class="d-flex justify-content-between align-items-center mb-4 gap-2">
+                                    <div class="custom-checkbox mb-0 d-flex align-items-center gap-2">
+                                        <input type="checkbox" class="form-check-input border-secondary m-0 flex-shrink-0" id="remember" style="width: 15px; height: 15px;">
+                                        <label class="form-check-label text-muted text-nowrap" style="font-size: 12px; padding-top: 2px;" for="remember">Remember for 30 days</label>
                                     </div>
-                                    <a href="#" class="text-primary text-decoration-none fw-medium" style="font-size: 14px;">Forgot password?</a>
+                                    <a href="#" class="text-primary text-decoration-none fw-medium text-nowrap ms-auto" style="font-size: 12px;">Forgot password?</a>
                                 </div>
                                 <button type="submit" class="btn-luxury w-100 mb-4 rounded-pill py-2">Sign In</button>
                                 
