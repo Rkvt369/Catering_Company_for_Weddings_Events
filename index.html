@@ -355,7 +355,15 @@
                 <style>
                     @media (min-width: 768px) and (max-width: 1024px) {
                         .testimonialSwiper .swiper-slide { height: auto !important; display: flex; }
-                        .testimonialSwiper .card { height: 100% !important; width: 100%; display: flex; flex-direction: column; justify-content: center; }
+                        .testimonialSwiper .card { height: 100% !important; width: 100%; display: flex; flex-direction: column; justify-content: flex-start; }
+                        .testimonialSwiper .card > p { flex-grow: 1; }
+                        .testimonialSwiper .card .d-flex { flex-shrink: 0; }
+                    }
+                    html[dir="rtl"] .testimonialSwiper {
+                        direction: ltr !important;
+                    }
+                    html[dir="rtl"] .testimonialSwiper .swiper-slide {
+                        direction: rtl !important;
                     }
                 </style>
 
@@ -443,8 +451,8 @@
                         <h2 class="display-5 font-heading text-primary mb-3 mt-2 mt-md-0">Ready to Plan Your Event?</h2>
                         <p class="lead text-muted mb-5">Book a free consultation today and let us create a bespoke culinary journey for your special occasion.</p>
                         <div class="d-flex gap-3 justify-content-center flex-column flex-sm-row align-items-center">
-                            <a href="contact.html" class="btn-luxury text-center" style="width: 100%; max-width: 220px;">Book Catering</a>
-                            <a href="contact.html" class="btn-outline-luxury text-center" style="width: 100%; max-width: 220px;">Free Consultation</a>
+                            <a href="contact.html" class="btn-luxury text-center" style="width: 100%; max-width: 250px; white-space: nowrap;">Book Catering</a>
+                            <a href="contact.html" class="btn-outline-luxury text-center" style="width: 100%; max-width: 250px; white-space: nowrap;">Free Consultation</a>
                         </div>
                     </div>
                 </div>

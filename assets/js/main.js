@@ -88,6 +88,25 @@ document.addEventListener('DOMContentLoaded', () => {
         });
         if (window.lucide) window.lucide.createIcons();
     }
+
+    // Automatically highlight the active navlink and remove from others
+    const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+    const navLinks = document.querySelectorAll('.nav-link, .dropdown-item');
+    navLinks.forEach(link => {
+        const href = link.getAttribute('href');
+        if (href && href === currentPath) {
+            link.classList.add('active');
+            // Highlight parent dropdown toggle if inside a dropdown
+            const parentDropdown = link.closest('.dropdown');
+            if (parentDropdown) {
+                const toggle = parentDropdown.querySelector('.dropdown-toggle');
+                if (toggle) toggle.classList.add('active');
+            }
+        } else {
+            // Remove hardcoded active classes from incorrect links
+            link.classList.remove('active');
+        }
+    });
 });
 
 window.toggleTheme = function() {

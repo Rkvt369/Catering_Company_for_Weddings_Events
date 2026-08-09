@@ -49,29 +49,29 @@
             padding: 12px;
             font-weight: 600;
         }
-        .btn-outline-secondary {
+        .auth-card .btn-outline-secondary {
             border-radius: 12px !important;
             border-color: #e0e0e0;
             color: #374151;
             font-weight: 500;
         }
-        .btn-outline-secondary:hover {
+        .auth-card .btn-outline-secondary:hover {
             background-color: #f9fafb;
             border-color: #d1d5db;
             color: #374151;
         }
         
         /* Dark Mode Overrides for Buttons */
-        html[data-theme="dark"] .btn-outline-secondary {
+        html[data-theme="dark"] .auth-card .btn-outline-secondary {
             color: #f9fafb;
             border-color: #4b5563;
         }
-        html[data-theme="dark"] .btn-outline-secondary:hover {
+        html[data-theme="dark"] .auth-card .btn-outline-secondary:hover {
             background-color: #374151;
             border-color: #6b7280;
             color: #ffffff;
         }
-        html[data-theme="dark"] .btn-outline-secondary img[alt="Apple"] {
+        html[data-theme="dark"] .auth-card .btn-outline-secondary img[alt="Apple"] {
             filter: invert(1);
         }
         
@@ -87,6 +87,25 @@
         a.text-primary:hover {
             text-decoration: underline !important;
             opacity: 0.8;
+        }
+        
+        /* Mobile alignment for eye icon */
+        @media (max-width: 767.98px) {
+            button[onclick^="togglePassword"] {
+                right: 15px !important;
+                margin-right: 0 !important;
+                top: 0 !important;
+                transform: none !important;
+                height: 100% !important;
+                display: flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+            }
+            html[dir="rtl"] button[onclick^="togglePassword"] {
+                left: 15px !important;
+                right: auto !important;
+                margin-left: 0 !important;
+            }
         }
     </style>
     <link rel="icon" type="image/svg+xml" href="assets/images/website-logo.svg">

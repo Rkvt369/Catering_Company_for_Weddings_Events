@@ -241,6 +241,7 @@ p, a, span, li, button, input {
     height: 2px;
     background: var(--secondary);
     transition: var(--transition);
+    border: none !important;
 }
 
 [dir="rtl"] .nav-link::after {
@@ -249,17 +250,34 @@ p, a, span, li, button, input {
 }
 
 .nav-link:hover::after,
-.nav-link.active::after {
+.nav-link.active::after,
+.nav-link.show::after {
     width: 100%;
 }
 
 .nav-link:hover,
-.nav-link.active {
+.nav-link.active,
+.nav-link.show {
     color: var(--primary) !important;
 }
 
-.dropdown-toggle::after {
-    display: none !important;
+/* Global Mobile Sidebar Alignment Fix for All Pages */
+#mobileMenu .nav-link {
+    display: inline-block;
+}
+#mobileMenu .dropdown-menu {
+    border: 0 !important;
+    box-shadow: none !important;
+    text-align: center !important;
+    width: 100% !important;
+    position: static !important;
+    transform: none !important;
+    margin-top: 10px !important;
+    padding-bottom: 0 !important;
+}
+#mobileMenu .dropdown-item {
+    display: flex !important;
+    justify-content: center !important;
 }
 
 /* Loader */
@@ -435,6 +453,10 @@ p, a, span, li, button, input {
 [data-theme="dark"] .accordion-luxury .accordion-button {
     background: var(--card-bg);
     color: var(--dark);
+}
+
+[data-theme="dark"] .accordion-luxury .accordion-button::after {
+    filter: invert(1) grayscale(1) brightness(2);
 }
 
 [data-theme="dark"] .accordion-luxury .accordion-body {
@@ -646,4 +668,22 @@ html:not([data-theme="dark"]) footer.bg-dark .form-control::placeholder {
 [dir="rtl"] .ms-lg-3 {
     margin-left: 0 !important;
     margin-right: 1rem !important;
+}
+
+/* Fix navbar wrapping at 1024px */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .nav-link {
+        margin: 0 4px !important;
+        font-size: 0.8rem;
+    }
+    .btn-luxury {
+        padding: 8px 16px !important;
+        font-size: 0.85rem;
+    }
+    .navbar-brand {
+        font-size: 1.4rem;
+    }
+    .d-flex.align-items-center.ms-lg-3 {
+        margin-left: 0.5rem !important;
+    }
 }
