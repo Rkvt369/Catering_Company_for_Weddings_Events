@@ -77,13 +77,13 @@
 
     <!-- Sticky Navbar -->
     <nav class="navbar navbar-expand-xl sticky-top navbar-luxury navbar-dark-text">
-        <div class="container">
+        <div class="container-fluid px-4 px-xl-5">
             <a class="navbar-brand text-primary d-flex align-items-center gap-2" href="index.html"><img src="assets/images/website-logo.svg" alt="Logo" class="website-logo" style="height:60px; width:auto; object-fit:contain;"><span>Royal Feast</span></a>
             <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
                 <i data-lucide="menu" class="text-dark"></i>
             </button>
-            <div class="collapse navbar-collapse d-none d-xl-block">
-                                                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <div class="collapse navbar-collapse d-none d-xl-flex align-items-center">
+                                                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-center">
                     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
                     <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
@@ -186,21 +186,21 @@
                     <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
                         <div class="card border-0 tilt-card shadow-sm h-100 p-5 rounded-4">
                             <i data-lucide="map-pin" class="text-secondary mx-auto mb-4" style="width:50px;height:50px;"></i>
-                            <h4 class="font-heading mb-3">Our Location</h4>
+                            <h3 class="font-heading mb-3">Our Location</h3>
                             <p class="text-muted mb-0">123 Luxury Avenue,<br> Beverly Hills, CA 90210</p>
                         </div>
                     </div>
                     <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
                         <div class="card border-0 tilt-card shadow-sm h-100 p-5 rounded-4">
                             <i data-lucide="phone" class="text-secondary mx-auto mb-4" style="width:50px;height:50px;"></i>
-                            <h4 class="font-heading mb-3">Call Us</h4>
+                            <h3 class="font-heading mb-3">Call Us</h3>
                             <p class="text-muted mb-0">+1 (800) 123-4567<br> +1 (800) 987-6543</p>
                         </div>
                     </div>
                     <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
                         <div class="card border-0 tilt-card shadow-sm h-100 p-5 rounded-4">
                             <i data-lucide="mail" class="text-secondary mx-auto mb-4" style="width:50px;height:50px;"></i>
-                            <h4 class="font-heading mb-3">Email Us</h4>
+                            <h3 class="font-heading mb-3">Email Us</h3>
                             <p class="text-muted mb-0">info@royalfeast.com<br> events@royalfeast.com</p>
                         </div>
                     </div>
@@ -217,6 +217,10 @@
                         <h2 class="display-5 font-heading text-white split-text">Request A Consultation</h2>
                     </div>
                     <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
+                        <style>
+                            select.form-control-luxury:invalid { color: rgba(255, 255, 255, 0.5) !important; }
+                            select.form-control-luxury option { color: var(--bs-body-color); }
+                        </style>
                         <form class="p-5 border border-secondary border-opacity-25 rounded-4 shadow-lg" style="background: rgba(255,255,255,0.02);">
                             <div class="row g-4">
                                 <div class="col-md-6">
@@ -229,7 +233,7 @@
                                     <input type="text" class="form-control form-control-luxury" placeholder="Phone Number">
                                 </div>
                                 <div class="col-md-6">
-                                    <select class="form-select form-control-luxury">
+                                    <select class="form-select form-control-luxury" required>
                                         <option value="" disabled selected>Event Type</option>
                                         <option value="wedding">Wedding</option>
                                         <option value="corporate">Corporate</option>
@@ -252,7 +256,7 @@
         <!-- Section 3: Google Map -->
         <section class="p-0">
             <div style="height: 400px; width: 100%;" data-aos="fade-in">
-                <iframe src="https://maps.google.com/maps?q=Beverly%20Hills,%20CA&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0; filter: grayscale(1) contrast(1.2) opacity(0.8);" allowfullscreen="" loading="lazy"></iframe>
+                <iframe src="https://maps.google.com/maps?q=Beverly%20Hills,%20CA&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
             </div>
         </section>
 
@@ -326,7 +330,7 @@
         <div class="container pt-4">
             <div class="row g-4">
                 <div class="col-lg-4 col-md-6">
-                    <h3 class="font-heading text-primary mb-4 d-flex align-items-center gap-2"><img src="assets/images/website-logo.svg" alt="Logo" class="website-logo" style="height:80px; width:auto; object-fit:contain;">Royal Feast</h3>
+                    <a href="index.html" class="text-decoration-none"><h3 class="font-heading text-primary mb-4 d-flex align-items-center gap-2"><img src="assets/images/website-logo.svg" alt="Logo" class="website-logo" style="height:80px; width:auto; object-fit:contain;">Royal Feast</h3></a>
                     <p class="text-white-50">Crafting unforgettable culinary experiences for your most cherished moments. Premium catering for luxury weddings and corporate events.</p>
                     <div class="d-flex gap-4 mt-4 align-items-center">
                         <a href="#" class="text-white text-decoration-none hover-primary transition-all">
